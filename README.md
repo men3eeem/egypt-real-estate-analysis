@@ -1,6 +1,7 @@
 # Egypt Real Estate Market Analysis
 
 End-to-end data analysis of ~19,000 property listings in Egypt: cleaning, EDA, SQL analytics, price prediction, and a year-over-year price comparison.
+**Live dashboard:** https://men3eeem.github.io/egypt-real-estate-analysis/dashboard/
 
 ## Data
 - **PropertyFinder listings (Aug 2025):** 19,924 raw rows, 18,997 after cleaning (388 outliers removed).
